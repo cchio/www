@@ -3,81 +3,120 @@
 <head>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
   <meta name="description" content="Clarence Chio">
   <meta name="author" content="Clarence Chio">
   <link rel="shortcut icon" href="favicon.ico">
-
   <title>Clarence Chio</title>
-
-  <!-- Bootstrap core CSS -->
-  <link href="css/bootstrap.css" rel="stylesheet">
-
-  <!-- Custom styles for this template -->
-  <link href="css/style.css" rel="stylesheet">
-  <link href="css/font-awesome.min.css" rel="stylesheet">
+  <link href="css/xp.css" rel="stylesheet">
 </head>
-
 <body>
 
-  <!-- Fixed navbar -->
-  <div class="navbar navbar-default navbar-fixed-top" role="navigation">
-    <div class="container">
-      <div class="navbar-header">
-        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-          <span class="sr-only">Toggle navigation</span>
-          <span class="icon-bar"></span>
-          <span class="icon-bar"></span>
-          <span class="icon-bar"></span>
-        </button>
-        <a class="navbar-brand" href="/">cchio</a>
+  <!-- ============ WELCOME / LOGIN ============ -->
+  <div id="welcome">
+    <div class="wl-bar"></div>
+    <div class="wl-top" style="height:18px;"></div>
+    <div class="wl-mid">
+      <div class="wl-brand">cchio<sup>XP</sup><br><small>professional</small></div>
+      <div class="wl-user">
+        <div class="wl-avatar">CC</div>
+        <div>
+          <div class="wl-name">Clarence Chio</div>
+          <div class="wl-hint">click to begin</div>
+        </div>
       </div>
-      <div class="navbar-collapse collapse navbar-right">
-        <ul class="nav navbar-nav">
-          <li class="active"><a href="/">home</a></li>
-          <!-- <li><a href="">blog</a></li> -->
-          <li><a href="public">public</a></li>
-          <li><a href="map">map</a></li>
-          <li><a href="book">book</a></li>
-          <li><a href="calendar">calendar</a></li>
-        </ul>
-      </div><!--/.nav-collapse -->
+    </div>
+    <div class="wl-bot" style="height:18px;"></div>
+    <div class="wl-foot">To begin, click your user name &nbsp;·&nbsp; cchio.org</div>
+    <div class="wl-bar"></div>
+  </div>
+
+  <!-- ============ DESKTOP ============ -->
+  <div id="desktop">
+    <div id="icons"></div>
+  </div>
+
+  <!-- ============ START MENU ============ -->
+  <div id="start-menu">
+    <div class="sm-header">
+      <div class="pfp">CC</div>
+      <div class="uname">Clarence Chio</div>
+    </div>
+    <div class="sm-body">
+      <div class="sm-left">
+        <div class="start-menu-item" data-open="about">
+          <span class="ico"><svg viewBox="0 0 48 48"><circle cx="24" cy="16" r="9" fill="#ffd27f" stroke="#b9842f" stroke-width="1.5"/><path d="M7 44c0-10 8-16 17-16s17 6 17 16z" fill="#3a8ee0" stroke="#0a246a" stroke-width="1.5"/></svg></span>
+          <span>About Me<div class="sub">Who is Clarence?</div></span>
+        </div>
+        <div class="sm-sep"></div>
+        <div class="start-menu-item" data-open="public">
+          <span class="ico"><svg viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="30" rx="3" fill="#fff" stroke="#888" stroke-width="1.5"/><rect x="6" y="10" width="36" height="8" rx="3" fill="#2f81dc"/><path d="M14 24h20M14 30h20M14 36h13" stroke="#3a8ee0" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+          <span>Public<div class="sub">Talks, teaching &amp; workshops</div></span>
+        </div>
+        <div class="start-menu-item" data-open="map">
+          <span class="ico"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="#3a8ee0" stroke="#0a246a" stroke-width="1.5"/><path d="M24 6c-7 7-7 29 0 36M24 6c7 7 7 29 0 36M7 18h34M7 30h34" fill="none" stroke="#cfeafc" stroke-width="1.5"/></svg></span>
+          <span>Map<div class="sub">Places I've been</div></span>
+        </div>
+        <div class="start-menu-item" data-open="book">
+          <span class="ico"><svg viewBox="0 0 48 48"><path d="M8 8h14c2 0 2 2 2 3v30c0-1 0-3-2-3H8z" fill="#e98b2f" stroke="#7a4a13" stroke-width="1.5"/><path d="M40 8H26c-2 0-2 2-2 3v30c0-1 0-3 2-3h14z" fill="#f4a94c" stroke="#7a4a13" stroke-width="1.5"/></svg></span>
+          <span>Book<div class="sub">Machine Learning &amp; Security</div></span>
+        </div>
+        <div class="start-menu-item" data-open="calendar">
+          <span class="ico"><svg viewBox="0 0 48 48"><rect x="7" y="9" width="34" height="32" rx="2" fill="#fff" stroke="#888" stroke-width="1.5"/><rect x="7" y="9" width="34" height="9" fill="#e0492a"/></svg></span>
+          <span>Calendar<div class="sub">Schedule a meeting</div></span>
+        </div>
+        <div class="sm-sep"></div>
+        <div class="start-menu-item" data-open="resume">
+          <span class="ico"><svg viewBox="0 0 48 48"><path d="M12 5h17l8 8v30H12z" fill="#fff" stroke="#888" stroke-width="1.5"/><path d="M29 5v8h8" fill="#e6e6e6" stroke="#888" stroke-width="1.5"/></svg></span>
+          <span>Resume<div class="sub">Curriculum vitae</div></span>
+        </div>
+      </div>
+      <div class="sm-right">
+        <div class="start-menu-item" onclick="window.open('https://coverbase.com/','_blank')">
+          <span class="ico">🏢</span><span>Coverbase</span>
+        </div>
+        <div class="start-menu-item" onclick="window.open('https://mlsec.net/','_blank')">
+          <span class="ico">📕</span><span>mlsec.net</span>
+        </div>
+        <div class="start-menu-item" onclick="window.open('https://github.com/cchio','_blank')">
+          <span class="ico">🐙</span><span>GitHub</span>
+        </div>
+        <div class="start-menu-item" onclick="window.open('https://www.linkedin.com/in/cchio','_blank')">
+          <span class="ico">💼</span><span>LinkedIn</span>
+        </div>
+        <div class="sm-sep"></div>
+        <div class="start-menu-item" onclick="window.open('mailto:mail@cchio.org')">
+          <span class="ico">✉️</span><span>E-mail</span>
+        </div>
+      </div>
+    </div>
+    <div class="sm-footer">
+      <div class="start-menu-item" id="sm-shutdown">
+        <span class="ico">⏻</span><span>Turn Off Computer</span>
+      </div>
     </div>
   </div>
 
-  <div id="contentwrap">
-    <div class="container centered">
-      <div class="row vertical-align">
-        <div class="col-lg-8 col-lg-offset-2">
-          <p>
-          I'm an engineer who loves <span id="buidl" /> things &amp; exploring new ideas.</br></br>
-          I wrote the book <a href="https://mlsec.net/" target="_blank" style="white-space:nowrap">Machine Learning and Security</a> by O'Reilly Media, <a href="https://www.ischool.berkeley.edu/people/clarence-chio" target="_blank" style="white-space:nowrap">teach at Berkeley</a>, co-founded <a href="https://unit21.ai/" target="_blank" style="white-space:nowrap">Unit21</a>, and now have put all my learnings towards building <a href="https://coverbase.com/" target="_blank" style="white-space:nowrap">Coverbase</a>. I sometimes share my ideas in AI and security through <a href="public">talks and workshops</a>. I have a B.S. + M.S. from Stanford Computer Science.</br></br>
-          I am Singaporean, but spend most of my time in the SF Bay Area now.
-          Reach out if you want to chat - <span class="my-electronic-mail"></span>
-        </p>
-      </div>
-    </div><!--/row -->
-  </div><!--/container -->
-</div><!--/contentwrap -->
+  <!-- ============ TASKBAR ============ -->
+  <div id="taskbar">
+    <div class="start-button" id="start-button">
+      <span class="flag"></span><span>start</span>
+    </div>
+    <div id="taskbar-apps"></div>
+    <div id="systray">
+      <span class="tray-ico">🔊</span>
+      <span class="tray-ico">🛡️</span>
+      <span id="clock">12:00 PM</span>
+    </div>
+  </div>
 
-<!-- Footer -->
-<footer class="fixed-bottom" id="footerwrap">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-12">
-        <p>
-          <a href="https://github.com/cchio" target="_blank"><i class="fa fa-github"></i></a>
-          <a href="https://www.facebook.com/cchio" target="_blank"><i class="fa fa-facebook"></i></a>
-          <a href="https://twitter.com/cchio" target="_blank"><i class="fa fa-twitter"></i></a>
-          <a href="https://www.linkedin.com/in/cchio" target="_blank"><i class="fa fa-linkedin"></i></a>
-        </p>
-      </div>
-    </div><!--row -->
-  </div><!--/container -->
-</div><!--/footerwrap -->
+  <!-- ============ SHUTDOWN OVERLAY ============ -->
+  <div id="shutdown">
+    <div class="wl-brand" style="font-size:34px;font-style:italic;font-weight:bold;">cchio<sup>XP</sup></div>
+    <div class="msg">Windows is shutting down...</div>
+    <div class="reboot" style="display:none;">You can <a href="#" class="reboot-link" style="color:#ffd479;">log back in</a> to continue.</div>
+  </div>
 
-<!-- Bootstrap core JavaScript -->
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
-<script src="js/bootstrap.min.js"></script>
+  <script src="js/xp.js"></script>
 </body>
 </html>

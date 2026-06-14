@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a5cc4"/>
+      <stop offset="0.35" stop-color="#2f81dc"/>
+      <stop offset="0.62" stop-color="#6fb6ee"/>
+      <stop offset="0.74" stop-color="#bfe4fb"/>
+      <stop offset="0.80" stop-color="#e8f6ff"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fd13a"/>
+      <stop offset="0.25" stop-color="#79b528"/>
+      <stop offset="0.6" stop-color="#54931a"/>
+      <stop offset="1" stop-color="#3a7611"/>
+    </linearGradient>
+    <radialGradient id="hilight" cx="0.45" cy="0.1" r="0.9">
+      <stop offset="0" stop-color="#c6e86b" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#9fd13a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="softer" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1600" height="1200" fill="url(#sky)"/>
+
+  <!-- Clouds -->
+  <g fill="#ffffff" filter="url(#softer)" opacity="0.92">
+    <ellipse cx="320" cy="230" rx="200" ry="46"/>
+    <ellipse cx="430" cy="205" rx="150" ry="40"/>
+    <ellipse cx="250" cy="250" rx="130" ry="34"/>
+    <ellipse cx="1230" cy="180" rx="240" ry="50"/>
+    <ellipse cx="1360" cy="210" rx="170" ry="40"/>
+    <ellipse cx="1100" cy="205" rx="150" ry="36"/>
+    <ellipse cx="800" cy="430" rx="260" ry="40" opacity="0.7"/>
+  </g>
+  <g fill="#ffffff" filter="url(#soft)" opacity="0.6">
+    <ellipse cx="600" cy="330" rx="120" ry="22"/>
+    <ellipse cx="980" cy="360" rx="160" ry="24"/>
+  </g>
+
+  <!-- Rolling green hill -->
+  <path d="M0,1200 L0,800
+           C 260,690 520,742 760,772
+           C 1010,802 1230,712 1600,860
+           L1600,1200 Z"
+        fill="url(#hill)"/>
+  <!-- Sunlit crest -->
+  <path d="M0,1200 L0,800
+           C 260,690 520,742 760,772
+           C 1010,802 1230,712 1600,860
+           L1600,1010
+           C 1230,900 1010,960 760,930
+           C 520,902 260,860 0,940 Z"
+        fill="url(#hilight)" opacity="0.55"/>
+</svg>
